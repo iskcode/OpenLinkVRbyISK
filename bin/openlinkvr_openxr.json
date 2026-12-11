@@ -1,0 +1,8 @@
+{
+    "file_format_version": "1.0.0",
+    "runtime":
+    {
+        "name": "OpenLinkVR Direct D3D12",
+        "library_path": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\bin\\openlinkvr_openxr.dll"
+    }
+}

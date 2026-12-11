@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "dgSpecHash": "+Dc70Rv5bUg=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Impossible de charger l'index de service pour la source https://api.nuget.org/v3/index.json.\r\n  Hôte inconnu. (api.nuget.org:443)\r\n  Hôte inconnu.",
+      "projectPath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+      "filePath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Impossible de charger l'index de service pour la source https://api.nuget.org/v3/index.json.\r\n  Hôte inconnu. (api.nuget.org:443)\r\n  Hôte inconnu.",
+      "projectPath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+      "filePath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Une erreur s’est produite lors de l’obtention des données de vulnérabilité du package\u00A0: Impossible de charger l'index de service pour la source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ISK\\.gemini\\antigravity\\scratch\\OpenLinkVR\\native_test\\native_test.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
